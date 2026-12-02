@@ -119,8 +119,8 @@ CANDIDATES = [
             "melts, the garlic turns warm and savoury, and the chilli "
             "gives a slow glow at the back of your throat. Crunchy, "
             "buttery, a little bit dangerous: the savoury midnight toast "
-            "that tastes like a snack bar at 1 a.m. Two minutes, one "
-            "knife, no pan."
+            "that tastes like the best thing on a snack-bar menu at "
+            "1 a.m. Two minutes, one knife, no pan."
         ),
         "score": 7.5,
         "note": (
